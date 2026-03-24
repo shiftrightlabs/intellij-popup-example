@@ -1,0 +1,20 @@
+<idea-plugin>
+    <id>com.popupintellij</id>
+    <name>Popup IntelliJ</name>
+    <vendor>popupintellij</vendor>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <postStartupActivity implementation="com.popupintellij.TipOfTheDayStartupActivity"/>
+    </extensions>
+
+    <actions>
+        <action id="popupintellij.showTip"
+                class="com.popupintellij.ShowTipAction"
+                text="Show Tip of the Day"
+                description="Display a productivity tip dialog">
+            <add-to-group group-id="HelpMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>
